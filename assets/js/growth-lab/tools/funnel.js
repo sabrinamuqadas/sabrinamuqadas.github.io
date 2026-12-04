@@ -1,9 +1,9 @@
-import { h, icon } from '../../components.js?v=1.0.47';
-import { debounce } from '../../utils.js?v=1.0.47';
-import { FUNNEL_STAGES, adjustRate, funnelCompare, funnelSensitivity, isNum } from '../calc.js?v=1.0.47';
-import { CURRENCIES, formatCurrency, formatNumber, formatPercent } from '../format.js?v=1.0.47';
-import { clearState, loadState, saveState } from '../state.js?v=1.0.47';
-import { barChart, copyButton, disclosure, inputForm, metric, notice, rangeField, resetButton, sectionHeading, selectField } from '../ui.js?v=1.0.47';
+import { h, icon } from '../../components.js?v=1.0.48';
+import { debounce } from '../../utils.js?v=1.0.48';
+import { FUNNEL_STAGES, adjustRate, funnelCompare, funnelSensitivity, isNum } from '../calc.js?v=1.0.48';
+import { CURRENCIES, formatCurrency, formatNumber, formatPercent } from '../format.js?v=1.0.48';
+import { clearState, loadState, saveState } from '../state.js?v=1.0.48';
+import { barChart, copyButton, disclosure, inputForm, metric, notice, rangeField, resetButton, sectionHeading, selectField } from '../ui.js?v=1.0.48';
 
 const TOOL = 'funnel';
 const SENSITIVITY_POINTS = 5;

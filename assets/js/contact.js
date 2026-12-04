@@ -1,5 +1,5 @@
-import { CONFIG } from './config.js?v=1.0.47';
-import { qs, qsa } from './utils.js?v=1.0.47';
+import { CONFIG } from './config.js?v=1.0.48';
+import { qs, qsa } from './utils.js?v=1.0.48';
 
 const { endpoint, extraFields = {}, subjectPrefix, minFillMs, cooldownMs } = CONFIG.contact;
 const COOLDOWN_KEY = 'sm-contact-last-sent';

@@ -1,13 +1,13 @@
-import { CONFIG } from './config.js?v=1.0.47';
-import { loadPortfolio } from './data.js?v=1.0.47';
-import { renderPortfolio, setupCvLinks, showDataNotice } from './components.js?v=1.0.47';
-import { initAnimations } from './animations.js?v=1.0.47';
-import { initNavigation } from './navigation.js?v=1.0.47';
-import { initTheme } from './theme.js?v=1.0.47';
-import { initContact } from './contact.js?v=1.0.47';
-import { initGrowthLab } from './growth-lab/index.js?v=1.0.47';
-import { initWelcome } from './welcome.js?v=1.0.47';
-import { qs, qsa } from './utils.js?v=1.0.47';
+import { CONFIG } from './config.js?v=1.0.48';
+import { loadPortfolio } from './data.js?v=1.0.48';
+import { renderPortfolio, setupCvLinks, showDataNotice } from './components.js?v=1.0.48';
+import { initAnimations } from './animations.js?v=1.0.48';
+import { initNavigation } from './navigation.js?v=1.0.48';
+import { initTheme } from './theme.js?v=1.0.48';
+import { initContact } from './contact.js?v=1.0.48';
+import { initGrowthLab } from './growth-lab/index.js?v=1.0.48';
+import { initWelcome } from './welcome.js?v=1.0.48';
+import { qs, qsa } from './utils.js?v=1.0.48';
 
 /** Loads an optional, privacy-friendly analytics script only when explicitly enabled in config.js. */
 function loadAnalytics() {

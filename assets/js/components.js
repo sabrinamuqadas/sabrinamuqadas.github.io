@@ -1,5 +1,5 @@
-import { CONFIG } from './config.js?v=1.0.47';
-import { getPath, qs, qsa, reducedMotion } from './utils.js?v=1.0.47';
+import { CONFIG } from './config.js?v=1.0.48';
+import { getPath, qs, qsa, reducedMotion } from './utils.js?v=1.0.48';
 
 /* ==========================================================================
    DOM helpers. All dynamic content is created with createElement/textContent,
