@@ -1,8 +1,8 @@
 "use strict";
 
-importScripts("./assets/js/version.js?v=1.0.48");
+importScripts("./assets/js/version.js?v=1.0.49");
 
-var ASSETVRN = self.SM_ASSET_VERSION || "1.0.48";
+var ASSETVRN = self.SM_ASSET_VERSION || "1.0.49";
 var AVERSION = "sabrina-shell-" + ASSETVRN;
 var PRECACHE = AVERSION + "-precache";
 var RUN_TIME = AVERSION + "-runtime";

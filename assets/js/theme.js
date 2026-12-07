@@ -1,5 +1,5 @@
-import { CONFIG } from './config.js?v=1.0.48';
-import { qs } from './utils.js?v=1.0.48';
+import { CONFIG } from './config.js?v=1.0.49';
+import { qs } from './utils.js?v=1.0.49';
 
 const { storageKey, metaColors } = CONFIG.theme;
 

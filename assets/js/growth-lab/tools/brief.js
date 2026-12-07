@@ -1,8 +1,8 @@
-import { h, icon } from '../../components.js?v=1.0.48';
-import { CONFIG } from '../../config.js?v=1.0.48';
-import { deliverMessage, emailLink, guardSubmission, setStatus } from '../../contact.js?v=1.0.48';
-import { clearState, loadState, saveState } from '../state.js?v=1.0.48';
-import { copyButton, nextId, notice } from '../ui.js?v=1.0.48';
+import { h, icon } from '../../components.js?v=1.0.49';
+import { CONFIG } from '../../config.js?v=1.0.49';
+import { deliverMessage, emailLink, guardSubmission, setStatus } from '../../contact.js?v=1.0.49';
+import { clearState, loadState, saveState } from '../state.js?v=1.0.49';
+import { copyButton, nextId, notice } from '../ui.js?v=1.0.49';
 
 const TOOL = 'brief';
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;

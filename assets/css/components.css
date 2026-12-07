@@ -646,7 +646,8 @@
 }
 
 .hero__headline .word__inner {
-  background: linear-gradient(100deg, var(--accent), var(--accent-2));
+  background: var(--accent);
+  /* linear-gradient(100deg, var(--accent), var(--accent-2)); */
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -2699,8 +2700,8 @@ a.contact-item__value:hover {
 
 .inixio-modal__close:hover,
 .inixio-modal__close:focus-visible {
-  border-color: #2dd4bf;
-  color: #2dd4bf;
+  border-color: var(--accent);
+  color: var(--accent);
   background: rgb(45 212 191 / 0.12);
 }
 

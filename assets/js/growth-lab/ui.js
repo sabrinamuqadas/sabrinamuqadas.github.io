@@ -1,6 +1,6 @@
-import { h, icon } from '../components.js?v=1.0.48';
-import { reducedMotion } from '../utils.js?v=1.0.48';
-import { toCsv } from './format.js?v=1.0.48';
+import { h, icon } from '../components.js?v=1.0.49';
+import { reducedMotion } from '../utils.js?v=1.0.49';
+import { toCsv } from './format.js?v=1.0.49';
 
 /** Small DOM building blocks shared by every Growth Lab tool. */
 

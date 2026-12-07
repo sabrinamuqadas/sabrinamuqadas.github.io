@@ -1,6 +1,6 @@
-import { h, icon } from '../../components.js?v=1.0.48';
-import { loadState, saveState } from '../state.js?v=1.0.48';
-import { copyButton, disclosure, nextId, notice, selectField, tabs } from '../ui.js?v=1.0.48';
+import { h, icon } from '../../components.js?v=1.0.49';
+import { loadState, saveState } from '../state.js?v=1.0.49';
+import { copyButton, disclosure, nextId, notice, selectField, tabs } from '../ui.js?v=1.0.49';
 
 const TOOL = 'outreach';
 
