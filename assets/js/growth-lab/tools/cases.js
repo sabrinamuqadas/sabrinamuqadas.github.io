@@ -1,6 +1,6 @@
-import { h, icon } from '../../components.js?v=1.0.49';
-import { loadState, saveState } from '../state.js?v=1.0.49';
-import { nextId, notice, tabs } from '../ui.js?v=1.0.49';
+import { h, icon } from '../../components.js?v=1.0.50';
+import { loadState, saveState } from '../state.js?v=1.0.50';
+import { nextId, notice, tabs } from '../ui.js?v=1.0.50';
 
 const TOOL = 'cases';
 

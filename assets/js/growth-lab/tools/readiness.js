@@ -1,7 +1,7 @@
-import { h, icon } from '../../components.js?v=1.0.49';
-import { readinessBand, readinessScore } from '../calc.js?v=1.0.49';
-import { clearState, loadState, saveState } from '../state.js?v=1.0.49';
-import { barChart, copyButton, nextId, notice, sectionHeading } from '../ui.js?v=1.0.49';
+import { h, icon } from '../../components.js?v=1.0.50';
+import { readinessBand, readinessScore } from '../calc.js?v=1.0.50';
+import { clearState, loadState, saveState } from '../state.js?v=1.0.50';
+import { barChart, copyButton, nextId, notice, sectionHeading } from '../ui.js?v=1.0.50';
 
 const TOOL = 'readiness';
 

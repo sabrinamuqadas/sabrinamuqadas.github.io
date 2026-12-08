@@ -1,4 +1,4 @@
-import { debounce, onScroll, qs, qsa } from './utils.js?v=1.0.49';
+import { debounce, onScroll, qs, qsa } from './utils.js?v=1.0.50';
 
 const MOBILE_QUERY = window.matchMedia('(max-width: 71.99rem)');
 

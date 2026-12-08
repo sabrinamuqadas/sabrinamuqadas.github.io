@@ -1,9 +1,9 @@
-import { h, icon } from '../../components.js?v=1.0.49';
-import { debounce } from '../../utils.js?v=1.0.49';
-import { isNum, pipelineForecast, scenarioSet } from '../calc.js?v=1.0.49';
-import { CURRENCIES, describeClients, formatCurrency, formatNumber, formatPercent, formatRatio } from '../format.js?v=1.0.49';
-import { clearState, loadState, saveState } from '../state.js?v=1.0.49';
-import { barChart, copyButton, disclosure, inputForm, metric, notice, rangeField, resetButton, sectionHeading, selectField } from '../ui.js?v=1.0.49';
+import { h, icon } from '../../components.js?v=1.0.50';
+import { debounce } from '../../utils.js?v=1.0.50';
+import { isNum, pipelineForecast, scenarioSet } from '../calc.js?v=1.0.50';
+import { CURRENCIES, describeClients, formatCurrency, formatNumber, formatPercent, formatRatio } from '../format.js?v=1.0.50';
+import { clearState, loadState, saveState } from '../state.js?v=1.0.50';
+import { barChart, copyButton, disclosure, inputForm, metric, notice, rangeField, resetButton, sectionHeading, selectField } from '../ui.js?v=1.0.50';
 
 const TOOL = 'pipeline';
 const SCENARIO_LABELS = { conservative: 'Conservative', base: 'Base case', optimistic: 'Optimistic' };

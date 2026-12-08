@@ -1,5 +1,5 @@
-import { CONFIG } from './config.js?v=1.0.49';
-import { clamp, finePointer, onScroll, qs, qsa, reducedMotion } from './utils.js?v=1.0.49';
+import { CONFIG } from './config.js?v=1.0.50';
+import { clamp, finePointer, onScroll, qs, qsa, reducedMotion } from './utils.js?v=1.0.50';
 
 const { motion, features } = CONFIG;
 

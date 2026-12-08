@@ -1,6 +1,6 @@
-import { CONFIG } from '../config.js?v=1.0.49';
-import { h, icon } from '../components.js?v=1.0.49';
-import { closeLabModal, labModalOpen, onLabModalClose, openLabModal } from './modal.js?v=1.0.49';
+import { CONFIG } from '../config.js?v=1.0.50';
+import { h, icon } from '../components.js?v=1.0.50';
+import { closeLabModal, labModalOpen, onLabModalClose, openLabModal } from './modal.js?v=1.0.50';
 
 /**
  * Growth Lab entry point: renders the tool cards and opens tools in the shared modal.
@@ -11,13 +11,13 @@ const LAB_DATA_URL = './assets/content/growth-lab.json';
 const TOOL_PARAM = 'tool';
 
 const loaders = {
-  pipeline: () => import('./tools/pipeline.js?v=1.0.49'),
-  readiness: () => import('./tools/readiness.js?v=1.0.49'),
-  funnel: () => import('./tools/funnel.js?v=1.0.49'),
-  channels: () => import('./tools/channels.js?v=1.0.49'),
-  cases: () => import('./tools/cases.js?v=1.0.49'),
-  outreach: () => import('./tools/outreach.js?v=1.0.49'),
-  brief: () => import('./tools/brief.js?v=1.0.49'),
+  pipeline: () => import('./tools/pipeline.js?v=1.0.50'),
+  readiness: () => import('./tools/readiness.js?v=1.0.50'),
+  funnel: () => import('./tools/funnel.js?v=1.0.50'),
+  channels: () => import('./tools/channels.js?v=1.0.50'),
+  cases: () => import('./tools/cases.js?v=1.0.50'),
+  outreach: () => import('./tools/outreach.js?v=1.0.50'),
+  brief: () => import('./tools/brief.js?v=1.0.50'),
 };
 
 const SIZES = { pipeline: 'lg', readiness: 'md', funnel: 'lg', channels: 'xl', cases: 'xl', outreach: 'xl', brief: 'md' };

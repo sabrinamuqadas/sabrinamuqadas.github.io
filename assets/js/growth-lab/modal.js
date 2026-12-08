@@ -1,5 +1,5 @@
-import { h, icon } from '../components.js?v=1.0.49';
-import { reducedMotion } from '../utils.js?v=1.0.49';
+import { h, icon } from '../components.js?v=1.0.50';
+import { reducedMotion } from '../utils.js?v=1.0.50';
 
 /**
  * One shared <dialog> hosts every Growth Lab tool. Native showModal() provides the
